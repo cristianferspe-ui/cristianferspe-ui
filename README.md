@@ -1,6 +1,6 @@
 # Cristianfer Silva Portillo
 
-Ingeniero en Automatización y Control Industrial · Técnico de Nivel Superior en Energías Renovables y Eficiencia Energética · Especialista de campo en parques eólicos, O&M y puesta en marcha · 10 años en diagnóstico de fallas y confiabilidad de aerogeneradores · Coquimbo, Chile
+Ingeniero en Automatización y Control Industrial · Supervisión O&M, puesta en marcha y confiabilidad en energía eólica · 10 años en parques eólicos · SCADA, PLC, Python y JavaScript · Coquimbo, Chile
 
 🌐 **Sitio web:** https://cristianferspe-ui.github.io/cristianferspe-ui/
 💼 **LinkedIn:** https://www.linkedin.com/in/cristianfer-silva-portillo
@@ -10,7 +10,7 @@ Ingeniero en Automatización y Control Industrial · Técnico de Nivel Superior 
 
 - 🌬️ **[Jefe de Parque](https://cristianferspe-ui.github.io/cristianferspe-ui/proyectos/jefe-de-parque/)**: simulador de mantenimiento predictivo en un parque eólico de 12 turbinas. Lees tendencias SCADA, programas preventivos y comparas tu MTBF, MTTR y disponibilidad contra la estrategia reactiva.
 - 🔎 **[Detective de Fallas](https://cristianferspe-ui.github.io/cristianferspe-ui/proyectos/detective-de-fallas/)**: análisis de causa raíz con Python y pandas en el navegador (Pyodide). Incluye Pareto, correlaciones, normalización por carga, Ishikawa y 5 porqués.
-- 🔧 **[Manipulador neumático de 2 ejes con control PLC](https://cristianferspe-ui.github.io/cristianferspe-ui/proyectos/manipulador/)**: GRAFCET, cadena de seguridad y validación en simulación (72/72 pruebas de lógica).
+- 🔧 **[Manipulador neumático de 2 ejes con control PLC](https://cristianferspe-ui.github.io/cristianferspe-ui/proyectos/manipulador/)**: GRAFCET, cadena de seguridad y validación en simulación (72/72 pruebas de lógica) y capa de datos en Node.js y MQTT.
 
 ---
 
